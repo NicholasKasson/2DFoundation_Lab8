@@ -1,0 +1,51 @@
+Lab 8:
+
+Chapter 12:
+Problem 1: (Chapter 12 #1)
+1. Add a log statement to the end of the runner’s fall() method that prints her initial vertical velocity, 
+      in pixels per second, after she starts to fall. 
+      You should see approximately 310 pixels per second. 
+      If the game is running at 60 frames per second, how many pixels per second is the runner falling for each animation frame?
+
+So my version is fluctuating between 71 and 78 FPS, but what I'm getting from the console is 306.072 px/s.
+and it's saying both "Fall velocity: 0 px/s" and "Fall velocity: 306.072 px/s"
+Though the relative factor is it shouldn't be affected by framerate, but if it matters, then it can be calculated differently.
+
+Problem 2: (Chapter 12 #2)
+2. Add a log statement to the beginning of the runner’s stopFalling() method prints her vertical velocity, in pixels per second. 
+      How many pixels per second is she moving vertically at that time?
+So it's giving me multiple values, based on where the player jumped from.
+
+Lower-end numbers are calcuated on the first fall (after the player spawns)
+stopFalling(): 348.69267692318584 px/s
+stopFalling(): 349.2963692307694 px/s
+stopFalling(): 349.3567384615384 px/s
+
+Higher-end numbers are calcuated on jumping from a high platform to a low platform.
+stopFalling(): 458.80615384615385 px/s
+stopFalling(): 466.6541538461539 px/s
+
+
+Problem 3: (Chapter 12 #3)
+3. With the log statements from the preceding exercises intact, do something to slow Snail Bait enough so that you see the game’s running slowly warning. 
+
+   Good ways to slow the game include running the browser’s profiler during gameplay, running your system backup software, 
+   or opening an application that has semitransparent windows. 
+
+   When the game displays the running slowly warning, click the Do not show this warning again and play the game. 
+   
+   Are the velocities in line with what you saw in Exercises 1 and 2? Why or why not?
+Okay, to be absolutely fair, the FPS counter did not update outside of respawning and the rare stutter (where i was running many games at once and still pushed the computer CPU & GPU to near 100%)
+however, it still gave me these results:
+
+Lab8-12-3.js:1188 fall() velocity: 93.6 px/s
+Lab8-12-3.js:1192 stopFalling(): 214.15384615384616 px/s
+Lab8-12-3.js:1188 fall() velocity: 93.6 px/s
+Lab8-12-3.js:1192 stopFalling(): 211.75384615384615 px/s
+Lab8-12-3.js:1192 stopFalling(): 193.05230769218628 px/s
+Lab8-12-3.js:1188 fall() velocity: 93.6 px/s
+Lab8-12-3.js:1192 stopFalling(): 313.10769230732694 px/s
+Lab8-12-3.js:1192 stopFalling(): 1.6615384615384614 px/s
+Lab8-12-3.js:1192 stopFalling(): 284.51076923056615 px/s
+Lab8-12-3.js:1188 fall() velocity: 93.23076923076924 px/s
+Lab8-12-3.js:1192 stopFalling(): 216.18461538461543 px/s
